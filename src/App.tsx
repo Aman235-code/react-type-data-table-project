@@ -148,11 +148,11 @@ function App() {
                 Array.from(new Set([...prev, ...allSelectedIds]))
               );
 
-              // Small delay to ensure DataTable updates
+          
               setTimeout(() => {
                 setSubmitting(false);
                 op.current?.hide();
-              }, 500);
+              }, 5000);
             }}
           >
             {submitting ? "Selecting..." : "Submit"}
